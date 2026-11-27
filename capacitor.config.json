@@ -1,0 +1,6 @@
+{
+  "appId": "com.stumble.shooter",
+  "appName": "Stumble-Shooter",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
